@@ -90,3 +90,4 @@ To scale this project for production:
 - Swap SQLite with PostgreSQL using `app.config['SQLALCHEMY_DATABASE_URI']`.
 - Replace local `uploads` storage with AWS S3 using `boto3`.
 - Integrate Stripe for premium storage tiers.
+"# dropix" 
