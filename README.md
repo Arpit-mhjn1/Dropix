@@ -59,10 +59,10 @@ Dropix is a premium, full-stack cloud file sharing web application. It features 
 ## Default Admin Credentials
 
 An admin account is automatically created on initialization:
-- **Email/Username:** admin@dropix.com / admin
-- **Password:** admin123
+- **Email/Username:** 🔐
+- **Password:** 🔐
 
-*Please change this password in a production environment.*
+*Ask The owner for email and password.*
 
 ## Project Structure
 
