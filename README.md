@@ -86,7 +86,7 @@ dropix/
 ```
 
 ## Deployed Link
-![Render](https://dropix-6267.onrender.com/)
+https://dropix-6267.onrender.com/
 
 ## Future Enhancements
 To scale this project for production:
