@@ -85,6 +85,9 @@ dropix/
     └── shared.html        # Public File Download Page
 ```
 
+## Deployed Link
+![Render](https://dropix-6267.onrender.com/)
+
 ## Future Enhancements
 To scale this project for production:
 - Swap SQLite with PostgreSQL using `app.config['SQLALCHEMY_DATABASE_URI']`.
